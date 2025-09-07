@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * @author Vishwarekha
+ *
+ */
+module DefaultAndStaticMethods {
+}
